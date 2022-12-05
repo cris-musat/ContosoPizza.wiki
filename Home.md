@@ -1,10 +1,10 @@
-dotnet --list-sdks
-dotnet new webapi -f net6.0
-dotnet dev-certs https --clean
-dotnet dev-certs https --trust
+### dotnet --list-sdks
+### dotnet new webapi -f net6.0
+### dotnet dev-certs https --clean
+### dotnet dev-certs https --trust
 
-dotnet build
-dotnet run
+### dotnet build
+### dotnet run
 
-dotnet tool install -g Microsoft.dotnet-httpprepl
-httprepl https://localhost:7062
+### dotnet tool install -g Microsoft.dotnet-httpprepl
+### httprepl https://localhost:7062
