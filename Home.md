@@ -8,3 +8,6 @@
 
 ### dotnet tool install -g Microsoft.dotnet-httpprepl
 ### httprepl https://localhost:7062
+
+## POST request 
+### post -c "{"name":"Hawaii", "isGlutenFree":false}"
